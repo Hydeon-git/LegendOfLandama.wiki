@@ -28,7 +28,7 @@ Welcome to the Project2_RPG wiki!
 
 
 ## Index
-0. [Home](https://github.com/Hydeon-git/Project2_RPG/wiki) 
+[Home](https://github.com/Hydeon-git/Project2_RPG/wiki) 
 
 1. [GDD](https://github.com/Hydeon-git/Project2_RPG/wiki/1.-GDD) 
 
