@@ -1,17 +1,9 @@
 Welcome to the Project2_RPG wiki!
 
--Game title and a short description with a screenshot.
-
--The students involved (names and github accounts)and their responsibilities.
-
--The index of sections.
-
 # Fake Xeics: RPG Game
-
-![Logo](https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png)
-
 **Short Description**:
 
+![Logo](https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png)
 
 ## Team members
 **Arnau Bonada**
