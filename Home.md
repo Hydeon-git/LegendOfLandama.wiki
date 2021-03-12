@@ -6,24 +6,24 @@ Welcome to the Project2_RPG wiki!
 ![Logo](https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png)
 
 ## Team members
-**Arnau Bonada**
-* _Code_
-* **Github**: [arnaubonada](https://github.com/arnaubonada)
-
-**Maria Garrigolas**
-* _UI_
-* **Github**: [Meeeri08](https://github.com/Meeeri08)
+**Albert Pou**
+* _Lead_
+* **Github**: [Hydeon-git](https://github.com/Hydeon-git)
 
 **Max Llovera**
 * _Design_
 * **Github**: [MaxLlovera](https://github.com/MaxLlovera)
 
-**Albert Pou**
-* _Lead_
-* **Github**: [Hydeon-git](https://github.com/Hydeon-git)
+**Arnau Bonada**
+* _Code_
+* **Github**: [arnaubonada](https://github.com/arnaubonada)
+
+**Maria Garrigolas**
+* _UI and Management_
+* **Github**: [Meeeri08](https://github.com/Meeeri08)
 
 **Arnau Ustrell**
-* _Production_
+* _Art + Audio_
 * **Github**: [ArnauUstrell](https://github.com/ArnauUstrell)
 
 
