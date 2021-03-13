@@ -1,9 +1,24 @@
-Welcome to the Project2_RPG wiki!
-
 # Fake Xeics: RPG Game
 **Short Description**:
 
 ![Logo](https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png)
+
+## Index
+[Home](https://github.com/Hydeon-git/Project2_RPG/wiki) 
+
+1. [GDD](https://github.com/Hydeon-git/Project2_RPG/wiki/1.-GDD) 
+
+2. [TDD](https://github.com/Hydeon-git/Project2_RPG/wiki/2.-TDD)
+
+3. [Production Plan](https://github.com/Hydeon-git/Project2_RPG/wiki/3.-Production-Plan)
+
+4. [GUI Design Document](https://github.com/Hydeon-git/Project2_RPG/wiki/4.-GUI-Design-Document)
+
+5. [Art Bible](https://github.com/Hydeon-git/Project2_RPG/wiki/5.-Art-Bible)
+
+6. [Audio Bible](https://github.com/Hydeon-git/Project2_RPG/wiki/6.-Audio-Bible)
+
+7. [QA Workflow](https://github.com/Hydeon-git/Project2_RPG/wiki/7.-QA-Workflow)
 
 ## Team members
 **Albert Pou**
@@ -25,21 +40,3 @@ Welcome to the Project2_RPG wiki!
 **Arnau Ustrell**
 * _Art + Audio_
 * **Github**: [ArnauUstrell](https://github.com/ArnauUstrell)
-
-
-## Index
-[Home](https://github.com/Hydeon-git/Project2_RPG/wiki) 
-
-1. [GDD](https://github.com/Hydeon-git/Project2_RPG/wiki/1.-GDD) 
-
-2. [TDD](https://github.com/Hydeon-git/Project2_RPG/wiki/2.-TDD)
-
-3. [Production Plan](https://github.com/Hydeon-git/Project2_RPG/wiki/3.-Production-Plan)
-
-4. [GUI Design Document](https://github.com/Hydeon-git/Project2_RPG/wiki/4.-GUI-Design-Document)
-
-5. [Art Bible](https://github.com/Hydeon-git/Project2_RPG/wiki/5.-Art-Bible)
-
-6. [Audio Bible](https://github.com/Hydeon-git/Project2_RPG/wiki/6.-Audio-Bible)
-
-7. [QA Workflow](https://github.com/Hydeon-git/Project2_RPG/wiki/7.-QA-Workflow)
