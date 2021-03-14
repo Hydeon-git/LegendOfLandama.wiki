@@ -1,5 +1,9 @@
 # Fake Xeics: Legend of Landama
-![Logo](https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png)
+
+<img src="https://i.ibb.co/TwzbDKN/portada.jpg" width="1000">
+
+<img src="https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png" width="1000">
+
 
 **Short Description**:
 
