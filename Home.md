@@ -1,7 +1,9 @@
-# Fake Xeics: RPG Game
+# Fake Xeics: Legend of Landama
+![Logo](https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png)
+
 **Short Description**:
 
-![Logo](https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png)
+
 
 ## Index
 [Home](https://github.com/Hydeon-git/Project2_RPG/wiki) 
