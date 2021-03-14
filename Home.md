@@ -1,13 +1,15 @@
-# Fake Xeics: Legend of Landama
+# Legend of Landama
 
 <img src="https://i.ibb.co/TwzbDKN/portada.jpg" width="1000">
 
-<img src="https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png" width="1000">
+Legend of Landama is an RPG Turn-Based video game developed by Fake Xeics Games.
 
+In this experience you will be able to travel in 4 different locations and battle lots of various enemies.
 
-**Short Description**:
+Dig in to the story to know who you are, and what's your destiny in this world.
 
-
+## About Us
+<img src="https://cdn.discordapp.com/attachments/811262591149146154/817781329495326720/Logoo.png" width="800">
 
 ## Index
 [Home](https://github.com/Hydeon-git/Project2_RPG/wiki) 
