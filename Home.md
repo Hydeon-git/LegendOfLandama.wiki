@@ -48,3 +48,6 @@ Dig in to the story to know who you are, and what's your destiny in this world.
 **Arnau Ustrell**
 * _Art + Audio_
 * **Github**: [ArnauUstrell](https://github.com/ArnauUstrell)
+
+## Investor Pitch
+[Link](https://docs.google.com/presentation/d/1Aw_hfZQ1K2yQWVJeoc9KTo056tGPoDdHVQt8VTXOuqQ/edit?usp=sharing) to our presentation for our investor.
